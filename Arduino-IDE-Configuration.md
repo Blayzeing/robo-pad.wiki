@@ -5,3 +5,6 @@
 
 ## RoboPad Core installation
 The [RoboPad Core](https://github.com/Blayzeing/robo-pad/tree/master/Firmware/robopad-core) currently must manually be placed in your Arduino libraries directory (At some point this might change) - check back with the respository as each time the core is updated, you may need to replace it.
+
+## Use
+RoboPad classess are now accessed through the inclusion of "RoboPadCore.h" or individual core libraries.
