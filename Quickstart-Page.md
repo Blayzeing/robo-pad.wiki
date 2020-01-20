@@ -1,5 +1,5 @@
 ## Hardware Assembly Quickstart
-![Hardware Diagram](https://raw.githubusercontent.com/Blayzeing/robo-pad/master/Hardware/Robo66%20Diagrams/Robo66-Practical-Diagram.png)
+![Hardware Diagram](https://raw.githubusercontent.com/Blayzeing/robo-pad/master/Hardware/Robo66%20Diagrams/Robo66-Practical-Diagram.png | width=100)
 Please refer to the [Hardware Assembly Guide](https://github.com/Blayzeing/robo-pad/wiki/Hardware-Assembly).
 
 ## Software Quickstart
